@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t . -v
+python3 -B -m jcs_canon_check canon samples/agent-card.json --out-hash
+python3 -B -m jcs_canon_check.cli equal samples/agent-card.json samples/agent-card-reordered.json
