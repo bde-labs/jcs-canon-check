@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jcs-canon-check"
+version = "0.1.0"
+description = "Offline RFC 8785 JSON canonicalizer: exact signing bytes, SHA-256, and I-JSON input checks."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["json", "canonicalization", "rfc8785", "jcs", "i-json", "signing", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Security :: Cryptography",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Text Processing",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+jcs-canon-check = "jcs_canon_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/jcs-canon-check"
+Repository = "https://github.com/bde-labs/jcs-canon-check"
+Issues = "https://github.com/bde-labs/jcs-canon-check/issues"
+
+[tool.setuptools]
+packages = ["jcs_canon_check"]
