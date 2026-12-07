@@ -1,0 +1,5 @@
+{"defaultInputModes":["text/plain"],"description":"Tab\u0009here, quote \u0022 and slash /",
+ "limits":{"timeoutSeconds":30,"temperature":7e-1,"maxTokens":4096.0},
+ "skills":[{"name":"Forecast","tags":["weather","rain"],"id":"forecast"}],
+ "capabilities":{"pushNotifications":false,"streaming":true},
+ "url":"https:\/\/agent.example\/a2a","version":"1.0.0","name":"Weather Helper"}
