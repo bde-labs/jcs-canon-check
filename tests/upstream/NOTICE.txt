@@ -1,0 +1,10 @@
+The files in tests/upstream/ come from json-canonicalization
+https://github.com/cyberphone/json-canonicalization
+commit 32a48195b9b20fe67b1795e39e4509f14d860b45, directory testdata/
+Copyright 2018 Anders Rundgren. Licensed under the Apache License, Version 2.0.
+See APACHE-2.0-json-canonicalization.txt (the upstream LICENSE file with LF line endings).
+
+outhex/<name>.txt are the upstream testdata/outhex/<name>.txt files, unchanged.
+inhex/<name>.txt hold the bytes of the upstream testdata/input/<name>.json files
+as lowercase hex, 32 bytes per line, so that every vendored file is printable ASCII.
+No upstream code is included.
